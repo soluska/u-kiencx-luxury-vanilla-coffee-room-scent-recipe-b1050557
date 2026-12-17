@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Write the Luxury Vanilla Coffee Room Scent Recipe entry text."""
+"""Write the Luxury Vanilla Coffee Room Scent Recipe entry text.
+
+The recipe is a balanced vanilla-coffee simmer pot: exact quantities,
+simple steps, and a scent description, for room scent only.
+"""
 
 from pathlib import Path
 
